@@ -324,10 +324,10 @@
     "@shikijs/types" "^3.23.0"
     "@shikijs/vscode-textmate" "^10.0.2"
 
-"@hamsa-ai/voice-agents-sdk@^0.6.1":
-  version "0.6.2"
-  resolved "https://registry.yarnpkg.com/@hamsa-ai/voice-agents-sdk/-/voice-agents-sdk-0.6.2.tgz#2f2786be49b71f454320659a37e40c3490845135"
-  integrity sha512-PDLPA+VkmNubLyBSLdgZDuArPniQLh2T9jXp664IRVi12m+RDhv8WpdVSrQ9d1EUFgiMoZZWA2R50BKuIHxncA==
+"@hamsa-ai/voice-agents-sdk@^0.7.0":
+  version "0.7.0"
+  resolved "https://registry.yarnpkg.com/@hamsa-ai/voice-agents-sdk/-/voice-agents-sdk-0.7.0.tgz#f53e9d023edeecfae3d6b67a31ec74fc7448cbad"
+  integrity sha512-iE57bZfhhGCls82k8QJyRGRmZXwuVuCd98ORIVZI+HXsTcYHCWYLWV6vCtCjnHds9kIovT5CKZn3JPKYK2MJ5Q==
   dependencies:
     events "^3.3.0"
     jwt-decode "^4.0.0"
