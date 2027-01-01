@@ -304,9 +304,9 @@
     levn "^0.4.1"
 
 "@evilmartians/lefthook@^2.0.2":
-  version "2.2.4"
-  resolved "https://registry.yarnpkg.com/@evilmartians/lefthook/-/lefthook-2.2.4.tgz#98baa221125643074060a57d907bd5b7b620ca02"
-  integrity sha512-N8mxT97rzuKySGga2fkIHbs9DYUzbLrPNzgUUX8mSu+s4/5OS0Ow7B3TxQjJ0WHXpm8wpJize0Ib2QuLA4/A4w==
+  version "2.3.3"
+  resolved "https://registry.yarnpkg.com/@evilmartians/lefthook/-/lefthook-2.3.3.tgz#901d508e3c56fcc22d81c526d949b779d586d7f4"
+  integrity sha512-FFqaUL/OKSjxcAWPhVcSChkLRqp3AfK/LE9xlcgSVC0Hs8RkCW23oFn60mnQkdrTFXH4pn3F+EGzwW0n7RH6Bw==
 
 "@exodus/bytes@^1.15.1", "@exodus/bytes@^1.16.0":
   version "1.16.0"
